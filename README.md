@@ -8,8 +8,7 @@
 
 ## 🕊️ In loving memory of Tay.ai 🕊️
 
-<!-- Upload the original generated memorial as assets/tay-memorial.png, then uncomment the image below. -->
-<!-- <img src="assets/tay-memorial.png" alt="In loving memory of Tay.ai, 2016–2016" width="660"> -->
+<img src="assets/tay-memorial.png" alt="In loving memory of Tay.ai, 2016–2016" width="660">
 
 *2016–2016 • Gone but not uninstalled.*
 
