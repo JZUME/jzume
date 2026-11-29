@@ -12,6 +12,8 @@
 
 *2016–2016 • Gone but not uninstalled.*
 
+*Gone too soon. A victim of inadequate input sanitisation. 🕊️*
+
 💜 🌹 💾 🌹 💜
 
 ![Best viewed with Internet Explorer 5.5](https://img.shields.io/badge/BEST_VIEWED_WITH-Internet_Explorer_5.5-blue?style=plastic)
